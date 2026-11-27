@@ -1,1 +1,1 @@
-# 软件在Relise里面
+# 软件在Releases里面
